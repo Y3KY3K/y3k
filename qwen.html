@@ -26,5 +26,5 @@ svg.emdr{width:100%;height:60px;display:block;margin:8px 0}
 </table>
 <script>
 document.getElementById('f').onsubmit=function(e){e.preventDefault();var v=document.getElementById('t').value.trim(),m=document.getElementById('msg');if(!v)return;
-fetch('https://ntfy.sh/y3k-wish-898f56fd642e',{method:'POST',body:v}).then(function(r){m.innerHTML=r.ok?'sent':'could not send';if(r.ok)document.getElementById('t').value='';}).catch(function(){m.innerHTML='could not send';});};
+fetch('https://tiles-dose-old-findlaw.trycloudflare.com/wish',{method:'POST',body:v}).then(function(r){m.innerHTML=r.ok?'sent':'could not send';if(r.ok)document.getElementById('t').value='';}).catch(function(){m.innerHTML='could not send';});};
 </script></body></html>
